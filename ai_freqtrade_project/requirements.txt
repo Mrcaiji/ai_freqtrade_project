@@ -1,0 +1,14 @@
+# Core trading bot framework (install from source or pip)
+freqtrade
+
+# Data processing and machine learning
+pandas
+numpy
+scikit-learn
+joblib
+
+# Technical analysis helpers (optional)
+ta
+
+# Logging and utilities
+nltk
